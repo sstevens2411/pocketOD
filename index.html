@@ -4478,16 +4478,16 @@
         var _toolToHash = {
             iop:'iopcorrectioncalculator', glaucoma:'glaucomariskcalculator', hvf:'visualfieldhub',
             plaquenil:'plaqueniltoxicitycalculator', myopia:'myopiaprogressioncalculator',
-            bv:'binocularvisionorms', bvdx:'binocularvisiondisordercalculator',
-            parks:'parks3steptest', dryeye:'dryeyereferencenorms', gonio:'gonioscopyrading',
+            bv:'binocularvisionnorms', bvdx:'binocularvisiondisordercalculator',
+            parks:'parks3steptest', dryeye:'dryeyereferencenorms', gonio:'gonioscopygrading',
             amblyopia:'amblyopiariskscreener', amd:'amdstagingcalculator',
             dr:'diabeticretinopathygrading', vfindex:'neurovisualfieldindex',
             colorvision:'colorvisionreference', va:'visualacuityconverter',
-            prentice:'prenticesrulecalculator', hofstetter:'hofstettornormscalculator',
+            prentice:'prenticesrulecalculator', hofstetter:'hofstetternormscalculator',
             iol:'iolpowercalculator', keratoconus:'keratoconusscreening',
             vanherick:'vanherickgrading', rapd:'rapdgradingscale',
             opticnerve:'opticnerveassessment', pupilcn:'pupilcranialnerveassessment',
-            clparam:'clparametercalculator', anisocoria:'anisocoreadecisiontree',
+            clparam:'clparametercalculator', anisocoria:'anisocoriadecisiontree',
             uveitislab:'uveitislabguide', eggers:'eggerschart',
             bruckner:'brucknerscreeningexamples', slaboff:'slaboffcalculator',
             herpes:'herpesantiviraldosing',
@@ -4495,6 +4495,11 @@
         };
         var _hashToTool = {};
         for (var k in _toolToHash) _hashToTool[_toolToHash[k]] = k;
+        // Old misspelled hashes, kept so existing links and bookmarks still open the right tool
+        _hashToTool.binocularvisionorms = 'bv';
+        _hashToTool.gonioscopyrading = 'gonio';
+        _hashToTool.hofstettornormscalculator = 'hofstetter';
+        _hashToTool.anisocoreadecisiontree = 'anisocoria';
 
         // Title mappings for non-tool pages
         var _clSubTitles = {
