@@ -4739,14 +4739,15 @@
 
             // BAUSCH + LOMB
             { name:"Biotrue ONEday", ct:"0.10 mm @ −3.00 D", brand:"Bausch + Lomb", type:"sphere", modality:"daily", dk:42, bc:"8.6", diam:"14.2", sphMin:-12, sphMax:6, cylMin:0, cylMax:0, addTypes:[], qty:"30, 90", price:"$80 (90pk)", wear:"DW", material:"Nesofilcon A (HyperGel)", privateLabels:[{name:"eureka!",retailer:"Walmart"}], sph50start:6.5 },
-            { name:"Biotrue ONEday for Astigmatism", ct:"0.10 mm @ −3.00 D", brand:"Bausch + Lomb", type:"toric", modality:"daily", dk:42, bc:"8.4", diam:"14.5", sphMin:-9, sphMax:4, cylMin:-0.75, cylMax:-2.75, addTypes:[], qty:"30, 90", price:"$86 (90pk)", wear:"DW", material:"Nesofilcon A (HyperGel)", axes:"10\u2013180\u00B0 (10\u00B0 steps)", privateLabels:[{name:"eureka! for Astigmatism",retailer:"Walmart"}], sph50start:6.5, stabilization:"Peri-Ballast", axisRestrictions: [
+            { name:"Biotrue ONEday for Astigmatism", ct:"0.10 mm @ −3.00 D", brand:"Bausch + Lomb", type:"toric", modality:"daily", dk:42, bc:"8.4", diam:"14.5", sphMin:-9, sphMax:4, cylMin:-0.75, cylMax:-2.75, addTypes:[], qty:"30, 90", price:"$86 (90pk)", wear:"DW", material:"Nesofilcon A (HyperGel)", axes:"10\u2013180\u00B0 (10\u00B0 steps)", privateLabels:[{name:"eureka! for Astigmatism",retailer:"Walmart"}], sph50start:6.5, hasPlano:true, stabilization:"Peri-Ballast", axisRestrictions: [
               { cyls: [-2.25], sphRange: [-6, 0], axes: [10,20,70,80,90,100,110,160,170,180] },
               { cyls: [-2.25], sphRange: [0.25, 4], axes: [10,20,80,90,100,160,170,180] },
               { cyls: [-2.25], sphRange: [-9, -6.25], axes: [10,20,90,160,170,180] },
-              { cyls: [-2.75], sphRange: [-6, 0], axes: [10,20,90,160,170,180] },
+              { cyls: [-2.75], sphRange: [-6, 0], axes: [10,20,90,160,170,180], sph50all:true },
               { cyls: [-2.75], sphRange: [-9, -6.25], axes: [] },
-              { cyls: [-2.75], sphRange: [0.25, 4], axes: [10,20,90,160,170,180] },
-              { cyls: [-0.75,-1.25,-1.75], sphRange: [0.25, 4], axes: [10,20,70,80,90,100,110,160,170,180] }
+              { cyls: [-2.75], sphRange: [0.25, 4], axes: [] },
+              { cyls: [-0.75,-1.25,-1.75], sphRange: [0.25, 4], axes: [10,20,70,80,90,100,110,160,170,180] },
+              { cyls: [-0.75,-1.25,-1.75], sphRange: [-9, -6.25], axes: [10,20,60,70,80,90,100,110,120,160,170,180] }
             ] },
             { name:"Biotrue ONEday for Presbyopia", ct:"0.10 mm @ −3.00 D", brand:"Bausch + Lomb", type:"multifocal", modality:"daily", dk:42, bc:"8.6", diam:"14.2", sphMin:-9, sphMax:6, cylMin:0, cylMax:0, addTypes:["Low","High"], qty:"30, 90", price:"$94 (90pk)", wear:"DW", material:"Nesofilcon A (HyperGel)", fittingGuide: {
                 addTable: [
