@@ -7637,9 +7637,9 @@
                 <div class="order-info-value">${i.value}</div>
             </div>`).join("");
 
-            const isAdjusted = state.tsAdjustment !== null;
-            const isNonAdapt = state.nonAdaptFrom !== null;
-            const isFullCyl = state.fullCylFrom !== null;
+            const isAdjusted = state.tsAdjustment != null;
+            const isNonAdapt = state.nonAdaptFrom != null;
+            const isFullCyl = state.fullCylFrom != null;
             const hasLensDrop = isAdjusted && state.tsAdjustment.overrides && Object.values(state.tsAdjustment.overrides).some(o => o.lensDropTo);
             const adjBanner = '';
             const nonAdaptBanner = isNonAdapt ? `<div class="order-note-box" style="background:var(--success-bg);border-color:var(--success-border);color:var(--success)"><strong>Non-Adapt Conversion:</strong> Cylinder folded into sphere via spherical equivalent</div>` : '';
@@ -10318,6 +10318,7 @@
                 tsAdjustment: null,
                 tsRotation: null,
                 nonAdaptFrom: null,
+                fullCylFrom: null,
                 sortBy: "dk",
                 sortDir: "desc",
                 browseLensFilter: null,
@@ -10402,6 +10403,7 @@
                     tsAdjustment: null,
                     tsRotation: null,
                     nonAdaptFrom: null,
+                    fullCylFrom: null,
                     sortBy: "dk",
                     sortDir: "desc",
                     browseLensFilter: null,
